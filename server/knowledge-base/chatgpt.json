@@ -1,0 +1,15 @@
+{
+    "model": "ChatGPT",
+    "best_practices": [
+        "Be specific and clear about the desired output.",
+        "Provide context or a persona (e.g., 'Act as a senior engineer').",
+        "Use delimiters like quotes or triple backticks to separate data.",
+        "Specify format requirements (JSON, Bullet points, Table)."
+    ],
+    "structure": {
+        "role": "System or context definition",
+        "task": "Specific instructions",
+        "constraints": "Limitations or style guides",
+        "format": "Output format expectations"
+    }
+}

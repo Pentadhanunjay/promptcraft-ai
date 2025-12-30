@@ -1,0 +1,15 @@
+{
+    "model": "Gemini",
+    "best_practices": [
+        "Use clear, natural language content.",
+        "Assign a persona to the model.",
+        "Break complex tasks into subtasks.",
+        "Use 'multimodal' cues if generating image prompts (subject, style, mood, lighting)."
+    ],
+    "structure": {
+        "context": "Background information",
+        "instruction": "Main query or command",
+        "examples": "Few-shot examples if complex",
+        "style": "Tone and format directives"
+    }
+}

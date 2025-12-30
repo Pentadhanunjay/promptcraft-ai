@@ -1,0 +1,15 @@
+{
+    "model": "Claude",
+    "best_practices": [
+        "Use XML tags (e.g., <instruction>, <context>) to structure the prompt.",
+        "Speak to Claude directly ('You are...').",
+        "Ask Claude to think step-by-step before answering.",
+        "Provide specific examples within tags."
+    ],
+    "structure": {
+        "system_role": "Persona definition",
+        "input_data": "Data enclosed in XML tags",
+        "instructions": "Task description referencing the XML tags",
+        "output_formatting": "Specific constraints on the response"
+    }
+}
